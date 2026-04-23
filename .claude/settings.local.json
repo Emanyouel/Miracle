@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:api.anthropic.com)",
+      "Bash(cp \"C:\\\\Users\\\\TABETH\\\\.claude\\\\projects\\\\c--Users-TABETH-OneDrive-Desktop-Miracle\\\\b133c4ea-67ec-468d-8532-71976e37fcd6\\\\tool-results\\\\webfetch-1776844823817-nk4r88.bin\" /tmp/design.gz)",
+      "Bash(gunzip /tmp/design.gz)",
+      "Read(//tmp/**)"
+    ]
+  }
+}
